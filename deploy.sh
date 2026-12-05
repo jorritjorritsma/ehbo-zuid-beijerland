@@ -7,8 +7,14 @@ ROOT="$(cd "$(dirname "$0")" && pwd)"
 MSG="${1:-Deploy dist/ to GitHub Pages}"
 WT=/tmp/ghpages-deploy
 
+git -C "$ROOT" worktree prune   # drop stale worktree registrations from interrupted runs
 git -C "$ROOT" worktree add "$WT" gh-pages
 trap 'git -C "$ROOT" worktree remove --force "$WT" 2>/dev/null || true' EXIT
+
+# Start from the remote gh-pages tip: GitHub adds commits there itself (CNAME
+# for the custom domain), and pushing without them gets rejected.
+git -C "$WT" fetch origin gh-pages
+git -C "$WT" reset --hard origin/gh-pages
 
 cd "$WT"
 # Keep CNAME: GitHub Pages stores the custom domain there; wiping it would remove the domain.

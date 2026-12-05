@@ -88,10 +88,7 @@
     }
   ],
   "contact": {
-    "text": "<h2 class='jw-heading-100'>Contact</h2> <p><strong>EHBO Zuid-beijerland</strong><br />KvK: 40324662</p> <p>Heeft u vragen? Neem contact met ons op via een van de onderstaande kanalen.</p>",
-    "links": {
-      "email": "mailto:ehbozuidbeijerland1@gmail.com"
-    }
+    "text": "<h2 class='jw-heading-100'>Contact</h2> <p><strong>EHBO Zuid-beijerland</strong><br />KvK: 40324662</p> <p>Voor vragen kunt u ons <a href='mailto:ehbozuidbeijerland1@gmail.com'>mailen</a>; wij nemen zo spoedig mogelijk contact met u op.</p>"
   },
   "over-ons": {
     "text": "<h2 class='jw-heading-100'>Over ons</h2> <p>KNV EHBO Zuid-Beijerland is een vereniging die zich inzet voor de veiligheid en gezondheid van de gemeenschap in de Hoeksche Waard. Ons ervaren team van EHBO-ers biedt hoogwaardige EHBO-diensten en cursussen. Wij zijn trots op onze persoonlijke benadering en toewijding aan het leveren van uitstekende service. Of het nu gaat om een noodgeval, een EHBO-cursus, of EHBO-diensten voor evenementen, wij staan klaar om te helpen.</p> <h3 class='jw-heading-85'>Bestuur</h3> <ul> <li>Gert Wagenmakers</li> <li>Janny van der Velde</li> <li>Henk van der Velden</li> <li>Jan de Ruiter</li> </ul>"
