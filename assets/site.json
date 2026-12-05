@@ -90,9 +90,7 @@
   "contact": {
     "text": "<h2 class='jw-heading-100'>Contact</h2> <p><strong>EHBO Zuid-beijerland</strong><br />KvK: 40324662</p> <p>Heeft u vragen? Neem contact met ons op via een van de onderstaande kanalen.</p>",
     "links": {
-      "email": "mailto:ehbozuidbeijerland1@gmail.com",
-      "whatsapp": "https://api.whatsapp.com/send?phone=31623029009",
-      "facebook": "https://facebook.com/profile.php?id=100091640700523"
+      "email": "mailto:ehbozuidbeijerland1@gmail.com"
     }
   },
   "over-ons": {
