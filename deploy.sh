@@ -11,7 +11,8 @@ git -C "$ROOT" worktree add "$WT" gh-pages
 trap 'git -C "$ROOT" worktree remove --force "$WT" 2>/dev/null || true' EXIT
 
 cd "$WT"
-find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+# Keep CNAME: GitHub Pages stores the custom domain there; wiping it would remove the domain.
+find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name 'CNAME' -exec rm -rf {} +
 cp -r "$ROOT/dist/." .
 git add -A
 if git diff --cached --quiet; then

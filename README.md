@@ -69,6 +69,19 @@ GitHub Pages builds in ~1 min; the CDN edge cache lasts up to 10 min
 `site.json` are visible on the next page load regardless, because `site.js`
 fetches it with a cache-busting query string.
 
+## Custom domain (www.ehbozuidbeijerland.nl)
+
+1. At the DNS provider: point `www` with a **CNAME** record to
+   `jorritjorritsma.github.io` (remove any existing record for `www` first).
+2. Repo → **Settings → Pages → Custom domain**: enter `www.ehbozuidbeijerland.nl`
+   → **Save**. GitHub verifies DNS, commits a `CNAME` file to `gh-pages`, and
+   provisions a Let's Encrypt certificate (minutes to ~1 h). Then tick
+   **Enforce HTTPS**.
+3. `deploy.sh` preserves the `CNAME` file, so deploys won't remove the domain.
+
+Note: the domain currently points at JouwWeb — switching it moves the live site
+to GitHub Pages, so do this when ready to leave JouwWeb.
+
 ## Local preview
 
 Open `dist/` as the workspace in VSCodium and run **Five-Server: Start**
